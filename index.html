@@ -36,7 +36,21 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#expertise">Expertise</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
+                <li class="nav-dropdown">
+                    <a href="#projects" class="nav-dropdown-toggle">Projects</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#projects" data-filter="all"><i class="fas fa-th-large"></i> All Categories</a></li>
+                        <li><a href="#projects" data-filter="genai"><i class="fas fa-robot"></i> Agentic & GenAI</a></li>
+                        <li><a href="#projects" data-filter="ml"><i class="fas fa-cogs"></i> Machine Learning</a></li>
+                        <li><a href="#projects" data-filter="dl"><i class="fas fa-network-wired"></i> Deep Learning</a></li>
+                        <li><a href="#projects" data-filter="cv"><i class="fas fa-eye"></i> Computer Vision</a></li>
+                        <li><a href="#projects" data-filter="nlp"><i class="fas fa-comments"></i> NLP</a></li>
+                        <li><a href="#projects" data-filter="autoencoder"><i class="fas fa-compress-arrows-alt"></i> AutoEncoders</a></li>
+                        <li><a href="#projects" data-filter="gan"><i class="fas fa-clone"></i> GANs</a></li>
+                        <li><a href="#projects" data-filter="data-analysis"><i class="fas fa-chart-bar"></i> Data Analysis</a></li>
+                        <li><a href="#projects" data-filter="graduation"><i class="fas fa-graduation-cap"></i> Graduation Project</a></li>
+                    </ul>
+                </li>
                 <li><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-sun"></i></button></li>
                 <li><a href="#contact" class="btn-contact">Contact Me</a></li>
             </ul>
@@ -323,19 +337,15 @@
             <div class="container">
                 <h2 class="section-title"><span class="num">04.</span> Featured Projects</h2>
 
-
-
-
                 <!-- Machine Learning -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="ml">
                     <div class="cat-icon-wrap"><i class="fas fa-folder"></i></div>
                     <span class="cat-label">Machine Learning</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
                     <!-- ML Projects -->
                     <!-- Heart Disease -->
-                    <div class="project-card" data-category="ml">
+                    <div class="project-card" data-category="ml" data-project-id="ml-heart">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-heartbeat"></i></div>
                             <a href="https://github.com/ahmedashraf792002/ML-Projects/tree/main/Heart%20Diseases" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -345,11 +355,12 @@
                             <h3>Heart Disease Prediction</h3>
                             <p class="description">Ensemble ML models with advanced preprocessing pipelines to improve prediction accuracy for heart disease risk assessment.</p>
                             <ul class="tech-list"><li>Ensemble ML</li><li>Preprocessing</li><li>Healthcare</li></ul>
+                            <button class="btn-project-details" data-project-id="ml-heart"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Airline -->
-                    <div class="project-card" data-category="ml">
+                    <div class="project-card" data-category="ml" data-project-id="ml-airline">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-plane"></i></div>
                             <a href="https://github.com/ahmedashraf792002/ML-Projects/tree/main/Advanced%20Data%20Analytics%20AirLine%20Passenger%20Satisfaction" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -359,11 +370,12 @@
                             <h3>Airline Passenger Satisfaction</h3>
                             <p class="description">Predicted passenger satisfaction using classification with feature engineering, visualized with Power BI dashboards.</p>
                             <ul class="tech-list"><li>Classification</li><li>Feature Eng</li><li>Power BI</li></ul>
+                            <button class="btn-project-details" data-project-id="ml-airline"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Liver Disease -->
-                    <div class="project-card" data-category="ml">
+                    <div class="project-card" data-category="ml" data-project-id="ml-liver">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-notes-medical"></i></div>
                             <a href="https://github.com/ahmedashraf792002/ML-Projects/tree/main/Liver%20Disease%20Prediction" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -373,11 +385,12 @@
                             <h3>Liver Disease Prediction</h3>
                             <p class="description">ML models to predict liver disease from patient records, enabling early and accurate clinical detection.</p>
                             <ul class="tech-list"><li>ML</li><li>Healthcare</li><li>Prediction</li></ul>
+                            <button class="btn-project-details" data-project-id="ml-liver"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Prostate Cancer -->
-                    <div class="project-card" data-category="ml">
+                    <div class="project-card" data-category="ml" data-project-id="ml-prostate">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-dna"></i></div>
                             <a href="https://github.com/ahmedashraf792002/ML-Projects/tree/main/Prostate%20Cancer%20Risk%20Prediction%20Using%20Lifestyle%20and%20Health%20Indicators" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -387,6 +400,7 @@
                             <h3>Prostate Cancer Risk</h3>
                             <p class="description">Classifier for prostate cancer risk from lifestyle and medical indicators with Power BI visualizations for clinical insight.</p>
                             <ul class="tech-list"><li>Classifier</li><li>Power BI</li><li>Medical</li></ul>
+                            <button class="btn-project-details" data-project-id="ml-prostate"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -397,15 +411,14 @@
                 </div>
 
                 <!-- Deep Learning -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="dl">
                     <div class="cat-icon-wrap"><i class="fas fa-network-wired"></i></div>
                     <span class="cat-label">Deep Learning</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
                     <!-- DL Projects -->
                     <!-- Brain Tumor -->
-                    <div class="project-card" data-category="dl">
+                    <div class="project-card" data-category="dl" data-project-id="dl-brain-tumor">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-brain"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/Brain%20Tumors" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -415,11 +428,12 @@
                             <h3>Brain Tumor Detection</h3>
                             <p class="description">CNN to classify brain tumors from MRI scans with high accuracy, aiding early and reliable medical diagnosis.</p>
                             <ul class="tech-list"><li>CNN</li><li>MRI</li><li>Medical Imaging</li></ul>
+                            <button class="btn-project-details" data-project-id="dl-brain-tumor"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Pneumonia -->
-                    <div class="project-card" data-category="dl">
+                    <div class="project-card" data-category="dl" data-project-id="dl-pneumonia">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-lungs"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/Chest%20X-Ray%20Images%20(Pneumonia)" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -429,11 +443,12 @@
                             <h3>Pneumonia Classification</h3>
                             <p class="description">Deep learning model classifying pneumonia from chest X-Ray images with high diagnostic accuracy using transfer learning.</p>
                             <ul class="tech-list"><li>Deep Learning</li><li>X-Ray</li><li>Classification</li></ul>
+                            <button class="btn-project-details" data-project-id="dl-pneumonia"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Speech -->
-                    <div class="project-card" data-category="dl">
+                    <div class="project-card" data-category="dl" data-project-id="dl-speech">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-microphone-alt"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/Speech%20Recognition" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -443,11 +458,12 @@
                             <h3>Speech Recognition System</h3>
                             <p class="description">DL-based speech-to-text pipeline with robust noise handling and optimized real-time inference performance.</p>
                             <ul class="tech-list"><li>DL</li><li>Audio Processing</li><li>Real-time</li></ul>
+                            <button class="btn-project-details" data-project-id="dl-speech"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
                     <!-- Elpv -->
-                    <div class="project-card" data-category="dl">
+                    <div class="project-card" data-category="dl" data-project-id="dl-elpv">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-solar-panel"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/Elpv%20Classification" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -457,6 +473,7 @@
                             <h3>Elpv Classification</h3>
                             <p class="description">Quality evaluation of solar cells from electroluminescence images using deep learning image analysis.</p>
                             <ul class="tech-list"><li>Image Analysis</li><li>Quality Control</li><li>DL</li></ul>
+                            <button class="btn-project-details" data-project-id="dl-elpv"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -466,14 +483,13 @@
                 </div>
 
                 <!-- Computer Vision -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="cv">
                     <div class="cat-icon-wrap"><i class="fas fa-eye"></i></div>
                     <span class="cat-label">Computer Vision</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
                     <!-- CV Projects -->
-                    <div class="project-card" data-category="cv">
+                    <div class="project-card" data-category="cv" data-project-id="cv-bone-fracture">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-bone"></i></div>
                             <a href="https://github.com/ahmedashraf792002/CV-Projects/tree/main/Bone%20Fracture%20Classification%20Using%20Mobilevit" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -483,10 +499,11 @@
                             <h3>Bone Fracture Classification</h3>
                             <p class="description">Built a MobileViT Transformer model to classify bone fractures from X-ray images, improving diagnostic efficiency.</p>
                             <ul class="tech-list"><li>MobileViT</li><li>Transformer</li><li>X-Ray</li></ul>
+                            <button class="btn-project-details" data-project-id="cv-bone-fracture"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="cv">
+                    <div class="project-card" data-category="cv" data-project-id="cv-asl">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-sign-language"></i></div>
                             <a href="https://github.com/ahmedashraf792002/CV-Projects/tree/main/ASL%20Detection%20%26%20Real%20Time" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -496,10 +513,11 @@
                             <h3>ASL Detection</h3>
                             <p class="description">Used CycleGAN to generate synthetic ASL data and trained a model for real-time sign recognition.</p>
                             <ul class="tech-list"><li>CycleGAN</li><li>Real-time</li><li>Sign Language</li></ul>
+                            <button class="btn-project-details" data-project-id="cv-asl"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="cv">
+                    <div class="project-card" data-category="cv" data-project-id="cv-ct-heart">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-heart"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/CT%20Heart%20Segmentation%20Using%20UNet" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -509,10 +527,11 @@
                             <h3>CT Heart Segmentation</h3>
                             <p class="description">Implemented U-Net architecture for precise segmentation of heart structures in CT scans.</p>
                             <ul class="tech-list"><li>U-Net</li><li>Segmentation</li><li>Medical Imaging</li></ul>
+                            <button class="btn-project-details" data-project-id="cv-ct-heart"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="cv">
+                    <div class="project-card" data-category="cv" data-project-id="cv-retina">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-eye"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/%F0%9F%A9%B8Retina%20Blood%20Vessel%20Segmentation%20using%20U-Net%F0%9F%A7%A0%F0%9F%93%88" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -522,6 +541,7 @@
                             <h3>Retina Vessel Segmentation</h3>
                             <p class="description">Automatic segmentation of blood vessels in retinal images using U-Net for opthalmologic diagnosis.</p>
                             <ul class="tech-list"><li>U-Net</li><li>Retina Analysis</li><li>Segmentation</li></ul>
+                            <button class="btn-project-details" data-project-id="cv-retina"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -530,14 +550,13 @@
                         class="view-more-link">View More Computer Vision Projects <i class="fas fa-arrow-right"></i></a>
                 </div>
                 <!-- Natural Language Processing -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="nlp">
                     <div class="cat-icon-wrap"><i class="fas fa-comments"></i></div>
                     <span class="cat-label">Natural Language Processing</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
                     <!-- NLP Projects -->
-                    <div class="project-card" data-category="nlp">
+                    <div class="project-card" data-category="nlp" data-project-id="nlp-language-detection">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-language"></i></div>
                             <a href="https://github.com/ahmedashraf792002/NLP-Projects/tree/main/Language%20Detection" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -547,10 +566,11 @@
                             <h3>Language Detection</h3>
                             <p class="description">Built an NLP classifier to identify the language of given text samples with high precision.</p>
                             <ul class="tech-list"><li>NLP</li><li>Text Classification</li><li>Identification</li></ul>
+                            <button class="btn-project-details" data-project-id="nlp-language-detection"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="nlp">
+                    <div class="project-card" data-category="nlp" data-project-id="nlp-arabic-sentiment">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-smile"></i></div>
                             <a href="https://github.com/ahmedashraf792002/NLP-Projects/tree/main/Arabic%20Sentiment%20Reviews" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -560,10 +580,11 @@
                             <h3>Arabic Sentiment Analysis</h3>
                             <p class="description">Fine-tuned BERT and trained LSTM to analyze sentiment in Arabic reviews.</p>
                             <ul class="tech-list"><li>BERT</li><li>LSTM</li><li>Arabic NLP</li></ul>
+                            <button class="btn-project-details" data-project-id="nlp-arabic-sentiment"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="nlp">
+                    <div class="project-card" data-category="nlp" data-project-id="nlp-paraphrase">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-copy"></i></div>
                             <a href="https://github.com/ahmedashraf792002/NLP-Projects/tree/main/Paraphrase%20Classification%20and%20Generation%20Using%20Transformers" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -573,10 +594,11 @@
                             <h3>Paraphrase Classification</h3>
                             <p class="description">Used XLNet for paraphrase detection and T5 for generating paraphrases with varied structure.</p>
                             <ul class="tech-list"><li>XLNet</li><li>T5</li><li>Generation</li></ul>
+                            <button class="btn-project-details" data-project-id="nlp-paraphrase"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="nlp">
+                    <div class="project-card" data-category="nlp" data-project-id="nlp-longformer">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-file-alt"></i></div>
                             <a href="https://github.com/ahmedashraf792002/NLP-Projects/tree/main/Text%20Classification%20Using%20Longformer-FineTuning" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -586,10 +608,11 @@
                             <h3>Longformer Classification</h3>
                             <p class="description">Fine-tuned Longformer model for text classification tasks involving long documents.</p>
                             <ul class="tech-list"><li>Longformer</li><li>Fine-tuning</li><li>NLP</li></ul>
+                            <button class="btn-project-details" data-project-id="nlp-longformer"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="nlp">
+                    <div class="project-card" data-category="nlp" data-project-id="nlp-amazon-reviews">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-shopping-cart"></i></div>
                             <a href="https://github.com/ahmedashraf792002/DL-Projects/tree/main/Amazon%20Reviews" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -599,6 +622,7 @@
                             <h3>Amazon Reviews Analysis</h3>
                             <p class="description">Deep learning based sentimental analysis on large-scale Amazon dataset.</p>
                             <ul class="tech-list"><li>Deep Learning</li><li>Sentiment</li><li>Big Data</li></ul>
+                            <button class="btn-project-details" data-project-id="nlp-amazon-reviews"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -608,13 +632,12 @@
                 </div>
 
                 <!-- AutoEncoders Analysis -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="autoencoder">
                     <div class="cat-icon-wrap"><i class="fas fa-compress-arrows-alt"></i></div>
                     <span class="cat-label">AutoEncoders</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
-                    <div class="project-card" data-category="autoencoder">
+                    <div class="project-card" data-category="autoencoder" data-project-id="autoencoder-colorization">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-palette"></i></div>
                             <a href="https://github.com/ahmedashraf792002/AutoEncoder-Projects/tree/main/Cifar10%20Image%20Colorization" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -624,10 +647,11 @@
                             <h3>Cifar10 Image Colorization</h3>
                             <p class="description">AutoEncoder-based model to colorize grayscale images from the Cifar10 dataset.</p>
                             <ul class="tech-list"><li>AutoEncoder</li><li>Image Processing</li><li>Colorization</li></ul>
+                            <button class="btn-project-details" data-project-id="autoencoder-colorization"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="autoencoder">
+                    <div class="project-card" data-category="autoencoder" data-project-id="autoencoder-mnist">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-project-diagram"></i></div>
                             <a href="https://github.com/ahmedashraf792002/AutoEncoder-Projects/tree/main/Visualize%20Mnist" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -637,6 +661,7 @@
                             <h3>Visualize Mnist</h3>
                             <p class="description">Dimensionality reduction and visualization of the MNIST dataset using AutoEncoders.</p>
                             <ul class="tech-list"><li>AutoEncoder</li><li>Visualization</li><li>MNIST</li></ul>
+                            <button class="btn-project-details" data-project-id="autoencoder-mnist"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -646,13 +671,12 @@
                 </div>
 
                 <!-- GANs Projects -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="gan">
                     <div class="cat-icon-wrap"><i class="fas fa-clone"></i></div>
                     <span class="cat-label">Generative Adversarial Networks (GANs)</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
-                    <div class="project-card" data-category="gan">
+                    <div class="project-card" data-category="gan" data-project-id="gan-cyclegan-asl">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-hands-helping"></i></div>
                             <a href="https://github.com/ahmedashraf792002/GAN-Projects/tree/main/Cycle%20GAN%20For%20ASL" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -662,10 +686,11 @@
                             <h3>Cycle GAN For ASL</h3>
                             <p class="description">Generating synthetic American Sign Language gestures using CycleGAN for data augmentation.</p>
                             <ul class="tech-list"><li>CycleGAN</li><li>Data Augmentation</li><li>ASL</li></ul>
+                            <button class="btn-project-details" data-project-id="gan-cyclegan-asl"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="gan">
+                    <div class="project-card" data-category="gan" data-project-id="gan-dcgan-fashion">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-tshirt"></i></div>
                             <a href="https://github.com/ahmedashraf792002/GAN-Projects/tree/main/DCGAN%20For%20Fashion%20Minst" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -675,6 +700,7 @@
                             <h3>DCGAN For Fashion Minst</h3>
                             <p class="description">Generating realistic fashion items using Deep Convolutional GANs trained on Fashion MNIST.</p>
                             <ul class="tech-list"><li>DCGAN</li><li>Image Generation</li><li>Fashion MNIST</li></ul>
+                            <button class="btn-project-details" data-project-id="gan-dcgan-fashion"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -684,13 +710,12 @@
                 </div>
 
                 <!-- GenAI Projects -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="genai">
                     <div class="cat-icon-wrap"><i class="fas fa-robot"></i></div>
                     <span class="cat-label">Agentic & Generative AI</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-qubeterra">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-gavel"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Qubeterra-AI-NextGen-AI-Regulation-Democratic-Values-RAG-Pipeline" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -700,10 +725,11 @@
                             <h3>AI Regulation & Democratic Values RAG Pipeline</h3>
                             <p class="description">Built a RAG knowledge infrastructure pipeline for an AI Regulation & Democratic Values agent-simulation domain as part of the Qubeterra AI NextGen fellowship.</p>
                             <ul class="tech-list"><li>Python</li><li>LangChain</li><li>PostgreSQL</li><li>pgvector</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-qubeterra"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-crewai-resume">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-file-alt"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Generative-AI-Projects/tree/main/CrowAI" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -713,10 +739,11 @@
                             <h3>Resume Screening System</h3>
                             <p class="description">Built a multi-agent AI resume screening application using CrewAI and sequential agent pipelines to automatically process, score, and rank candidate CVs against job descriptions.</p>
                             <ul class="tech-list"><li>CrewAI</li><li>LangChain</li><li>Ollama</li><li>OpenAI</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-crewai-resume"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-rag-api">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-server"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Generative-AI-Projects/tree/main/RAG/Projects" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -726,10 +753,11 @@
                             <h3>RAG System API</h3>
                             <p class="description">Built a production-ready RAG REST API with modular LLM provider support for OpenAI and Ollama, asynchronous MongoDB integration, and multi-project isolation.</p>
                             <ul class="tech-list"><li>FastAPI</li><li>MongoDB</li><li>LangChain</li><li>OpenAI</li><li>Ollama</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-rag-api"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-llama-docqa">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-robot"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Generative-AI-Projects/tree/main/LLAMA_3_1%20%20RAG%20Doc%20QA%20ChromaDB" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -739,10 +767,11 @@
                             <h3>LLAMA 3.1 RAG Doc QA</h3>
                             <p class="description">Document Question-Answering system using Llama 3.1, Retrieval-Augmented Generation (RAG), and ChromaDB vector store.</p>
                             <ul class="tech-list"><li>Llama 3.1</li><li>RAG</li><li>ChromaDB</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-llama-docqa"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-streamlit-multidoc">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-layer-group"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Generative-AI-Projects/tree/main/LLAMA_3_1%20%20RAG%20Multi%20Doc%20QA%20Streamlit" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -752,10 +781,11 @@
                             <h3>Multi-Doc RAG with Streamlit</h3>
                             <p class="description">Interactive interface for querying multiple documents using RAG and Llama 3.1.</p>
                             <ul class="tech-list"><li>RAG</li><li>Streamlit</li><li>Llama 3.1</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-streamlit-multidoc"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="genai">
+                    <div class="project-card" data-category="genai" data-project-id="genai-doc-summarizer">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-file-contract"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Generative-AI-Projects/tree/main/Document%20Summarizer%20with%20LlamaIndex%20%26%20Llama%203" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -765,6 +795,7 @@
                             <h3>Document Summarizer</h3>
                             <p class="description">Automated document summarization tool powered by LlamaIndex and Llama 3.</p>
                             <ul class="tech-list"><li>LlamaIndex</li><li>Llama 3</li><li>Summarization</li></ul>
+                            <button class="btn-project-details" data-project-id="genai-doc-summarizer"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -774,66 +805,67 @@
                         class="view-more-link">View More Generative AI Projects <i class="fas fa-arrow-right"></i></a>
                 </div>
 
-                <!-- PowerBI Projects -->
-                <h3 class="category-title active">
+                <!-- Data Analysis Projects -->
+                <h3 class="category-title active" data-category="data-analysis">
                     <div class="cat-icon-wrap"><i class="fas fa-chart-bar"></i></div>
-                    <span class="cat-label">PowerBI Analysis</span>
-                    <i class="fas fa-chevron-down"></i>
+                    <span class="cat-label">Data Analysis</span>
                 </h3>
                 <div class="projects-grid active">
-                    <div class="project-card" data-category="powerbi">
+                    <div class="project-card" data-category="data-analysis" data-project-id="powerbi-airline">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-plane-departure"></i></div>
                             <a href="https://github.com/ahmedashraf792002/PowerBI-Projects/tree/main/Airline%20Passenger%20Satisfaction%20Report" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
                         </div>
                         <div class="project-card-inner">
-                            <span class="project-badge">PowerBI</span>
+                            <span class="project-badge">Data Analysis</span>
                             <h3>Airline Passenger Report</h3>
                             <p class="description">Comprehensive Power BI dashboard analyzing passenger satisfaction metrics.</p>
                             <ul class="tech-list"><li>Power BI</li><li>Data Viz</li><li>Analytics</li></ul>
+                            <button class="btn-project-details" data-project-id="powerbi-airline"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="powerbi">
+                    <div class="project-card" data-category="data-analysis" data-project-id="powerbi-healthcare">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-heartbeat"></i></div>
                             <a href="https://github.com/ahmedashraf792002/PowerBI-Projects/tree/main/Healthcare%20provider%20Dashboard" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
                         </div>
                         <div class="project-card-inner">
-                            <span class="project-badge">PowerBI</span>
+                            <span class="project-badge">Data Analysis</span>
                             <h3>Healthcare Dashboard</h3>
                             <p class="description">Interactive dashboard for healthcare providers to track key performance indicators.</p>
                             <ul class="tech-list"><li>Power BI</li><li>Healthcare</li><li>Dashboard</li></ul>
+                            <button class="btn-project-details" data-project-id="powerbi-healthcare"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="powerbi">
+                    <div class="project-card" data-category="data-analysis" data-project-id="powerbi-salary">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-money-bill-wave"></i></div>
                             <a href="https://github.com/ahmedashraf792002/PowerBI-Projects/tree/main/The%20AI%2C%20ML%2C%20Data%20Science%20Salary%20Analysis" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
                         </div>
                         <div class="project-card-inner">
-                            <span class="project-badge">PowerBI</span>
+                            <span class="project-badge">Data Analysis</span>
                             <h3>AI/ML Salary Analysis</h3>
                             <p class="description">Visual analysis of salary trends in AI, ML, and Data Science across different regions.</p>
                             <ul class="tech-list"><li>Power BI</li><li>Salary Data</li><li>Trends</li></ul>
+                            <button class="btn-project-details" data-project-id="powerbi-salary"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
 
                 <div class="view-more-wrapper">
                     <a href="https://github.com/ahmedashraf792002/PowerBI-Projects" target="_blank"
-                        class="view-more-link">View More PowerBI Projects <i class="fas fa-arrow-right"></i></a>
+                        class="view-more-link">View More Data Analysis Projects <i class="fas fa-arrow-right"></i></a>
                 </div>
 
                 <!-- Graduation Project -->
-                <h3 class="category-title active">
+                <h3 class="category-title active" data-category="graduation">
                     <div class="cat-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
                     <span class="cat-label">Graduation Project</span>
-                    <i class="fas fa-chevron-down"></i>
                 </h3>
                 <div class="projects-grid active">
-                    <div class="project-card" data-category="graduation">
+                    <div class="project-card" data-category="graduation" data-project-id="graduation-alzheimer">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-brain"></i></div>
                             <a href="https://github.com/ahmedashraf792002/Leader-Graduation-Project" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -843,10 +875,11 @@
                             <h3>Alzheimer’s Detection with GenerativeAI</h3>
                             <p class="description">Innovative solution using AI and Generative technologies for early detection of Alzheimer's symptoms, improving treatment opportunities.</p>
                             <ul class="tech-list"><li>GenerativeAI</li><li>Deep Learning</li><li>Healthcare</li></ul>
+                            <button class="btn-project-details" data-project-id="graduation-alzheimer"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="graduation">
+                    <div class="project-card" data-category="graduation" data-project-id="graduation-ema">
                         <div class="project-card-header">
                             <div class="project-card-icon"><i class="fas fa-video"></i></div>
                             <a href="https://github.com/ahmedashraf792002/EMA" target="_blank" class="project-card-header-link" title="GitHub"><i class="fab fa-github"></i></a>
@@ -856,6 +889,7 @@
                             <h3>Classroom Monitor System (EMA)</h3>
                             <p class="description">Real-time AI monitoring for student attendance and behavior using object detection, body tracking, and face recognition.</p>
                             <ul class="tech-list"><li>Computer Vision</li><li>Real-time</li><li>Tracking</li></ul>
+                            <button class="btn-project-details" data-project-id="graduation-ema"><i class="fas fa-circle-info"></i> Project Details</button>
                         </div>
                     </div>
                 </div>
@@ -864,10 +898,6 @@
                     <a href="https://github.com/ahmedashraf792002/Leader-Graduation-Project" target="_blank"
                         class="view-more-link">View More Graduation Projects <i class="fas fa-arrow-right"></i></a>
                 </div>
-            </div>
-
-
-
             </div>
         </section>
 
@@ -949,6 +979,45 @@
     <footer>
         <p>Designed & Built by Ahmed Ashraf</p>
     </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-badge-wrapper">
+                    <span id="modal-badge" class="project-badge">Category</span>
+                    <span id="modal-status" class="project-status-tag">IEEE Paper</span>
+                </div>
+                <h2 id="modal-title">Project Title</h2>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h3><i class="fas fa-align-left"></i> Overview & Architecture</h3>
+                    <p id="modal-overview"></p>
+                </div>
+                
+                <div class="modal-section" id="modal-features-section">
+                    <h3><i class="fas fa-list-check"></i> Key Features & Highlights</h3>
+                    <ul id="modal-features" class="modal-features-list"></ul>
+                </div>
+
+                <div class="modal-section" id="modal-metrics-section">
+                    <h3><i class="fas fa-chart-line"></i> Key Metrics & Impact</h3>
+                    <div id="modal-metrics" class="modal-metrics-grid"></div>
+                </div>
+
+                <div class="modal-section">
+                    <h3><i class="fas fa-microchip"></i> Technologies & Tools</h3>
+                    <div id="modal-tech" class="modal-tech-tags"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a id="modal-github" href="#" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> View Repository</a>
+                <a id="modal-demo" href="#" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Open Project / Notebook</a>
+            </div>
+        </div>
+    </div>
 
     <script src="js/script.js"></script>
 </body>
